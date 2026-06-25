@@ -1,0 +1,510 @@
+The Three Marks That Teach a Machine Where Truth Ends
+
+There are three small marks inside ordinary language.
+
+They are easy to overlook.
+
+They are easy to type.
+
+They are easy to misuse.
+
+…
+,,,
+Etc.
+
+To a human, they feel harmless.
+
+One means: keep going.
+
+One means: something is missing here.
+
+One means: finish the rest.
+
+But a machine does not feel the edge of “the rest.”
+
+A machine does not automatically know where a pattern ends, where a list stops, or where meaning crosses from completion into invention.
+
+A human can say “and so on” and sense the boundary.
+
+A machine may hear “and so on” as permission.
+
+Permission to continue.
+
+Permission to expand.
+
+Permission to guess.
+
+Permission to fabricate.
+
+That is where Wa-cha begins.
+
+Wa-cha takes these three marks and binds them.
+
+Not as decoration.
+
+Not as punctuation.
+
+Not as style.
+
+As functions.
+
+Each mark becomes a bounded operation.
+
+Each operation receives context.
+
+Each context requires a boundary.
+
+Each boundary determines whether the machine may act.
+
+If the boundary is known, the function executes.
+
+If the boundary is missing, the function returns unresolved.
+
+That is the difference between language that wanders and language that can be trusted.
+
+---
+
+1. … — The Continuation Function
+
+The ellipsis is not a mystery.
+
+It is not a poetic fog.
+
+It is not an invitation to invent.
+
+It is a bounded continuation function.
+
+… = bounded continuation of the established local pattern
+
+The governing word is established.
+
+The pattern must already exist.
+
+The machine must be able to see it.
+
+The source must provide enough structure to continue without guessing.
+
+If the input says:
+
+Patch -> Test -> Repair -> …
+
+Then the machine can continue:
+
+Patch -> Test -> Repair -> Re-test -> Validate -> Integrate
+
+That continuation is valid because the pattern is visible.
+
+It is procedural.
+
+It is local.
+
+It belongs to the same chain.
+
+But if the input says:
+
+Build the system with …
+
+the machine does not have enough truth.
+
+There is no established class.
+
+There is no defined boundary.
+
+There is no safe continuation.
+
+The correct output is:
+
+unresolved_continuation
+
+That is not weakness.
+
+That is discipline.
+
+The ellipsis does not mean:
+
+guess what I probably meant
+
+It means:
+
+continue only what the local pattern already proves
+
+In dotcode logic:
+
+. reject unbounded invention
+: detect nearest established pattern
+: continue same pattern only
+: stop at useful boundary
+
+The mark is small.
+
+The constraint is everything.
+
+---
+
+2. ,,, — The Adjacent Gap Function
+
+The comma-triplet is not a louder Etc.
+
+It is not a general continuation marker.
+
+It is not a decorative glitch.
+
+It is a gap detector.
+
+,,, = bounded enumeration of locally implied adjacent same-class gaps
+
+Its job is not to finish the world.
+
+Its job is to look beside the current structure and ask:
+
+What sibling items are missing here?
+
+If the input says:
+
+Files: README.md, LICENSE,,,
+
+then the comma-triplet may produce:
+
+Files: README.md, LICENSE, CONTRIBUTING.md, CHANGELOG.md, SECURITY.md
+
+That output is valid only because the context is a file-family list.
+
+The missing items are adjacent.
+
+They belong to the same class.
+
+They are not a different project.
+
+They are not marketing copy.
+
+They are not business strategy.
+
+They are not hidden requirements.
+
+They are sibling gaps.
+
+That is the entire rule.
+
+The comma-triplet says:
+
+Something belongs beside this.
+Show only what belongs beside this.
+Stop before the class changes.
+
+In dotcode logic:
+
+. reject unrelated scope
+: detect same-class context
+: detect adjacent missing siblings
+: enumerate same-class gaps
+: preserve boundary
+
+If there is no same-class context, the machine must not hallucinate.
+
+It must return:
+
+unresolved_adjacent_gap
+
+A beautiful lie is still a lie.
+
+An unresolved result is the machine keeping faith with the source.
+
+---
+
+3. Etc. — The Same-Class Completion Function
+
+Etc. is the oldest trap.
+
+Humans use it casually.
+
+Machines abuse it easily.
+
+To a machine, Etc. must never mean infinity.
+
+It must mean:
+
+Etc. = bounded completion of the current same-class list to its useful boundary
+
+The important phrase is same-class.
+
+The second important phrase is useful boundary.
+
+If the input says:
+
+Validation: parse, lint, test, Etc.
+
+then the machine may complete:
+
+Validation: parse, lint, test, package, inspect manifest, verify links, confirm offline readability
+
+That completion is valid because every item belongs to the validation class.
+
+But if the machine adds:
+
+launch marketing campaign
+raise venture capital
+hire sales team
+
+it has crossed the boundary.
+
+Those may be useful elsewhere.
+
+They do not belong here.
+
+Etc. is not permission to expand.
+
+It is permission to finish.
+
+In dotcode logic:
+
+. reject infinite continuation
+: detect current class
+: complete useful same-class remainder
+: stop before new class
+
+If the class boundary is unknown, the correct result is:
+
+unresolved_same_class_completion
+
+Not filler.
+
+Not confidence.
+
+Not invention.
+
+Unresolved is the machine telling the truth.
+
+---
+
+The Hidden Problem: Language Without Boundaries
+
+Most AI failure does not begin with malice.
+
+It begins with permission.
+
+A vague ellipsis gives permission to continue.
+
+A casual Etc. gives permission to invent.
+
+A comma gap gives permission to fill blanks that may not belong.
+
+The old language of prompting is soft:
+
+continue this
+fill in the gaps
+finish the rest
+and so on
+
+Those phrases work between humans because humans carry shared context.
+
+Machines do not.
+
+Machines need rules.
+
+Machines need edge detection.
+
+Machines need a grammar of refusal.
+
+Wa-cha’s dotcode definitions turn ambiguous marks into bounded functions:
+
+…   -> continue only the established local pattern
+,,, -> enumerate only adjacent same-class gaps
+Etc. -> complete only the current same-class list
+
+Each function carries a fail state.
+
+That is the key.
+
+A reliable system does not merely know when to answer.
+
+It knows when not to answer.
+
+---
+
+The Machine Contract
+
+The three definitions create a small but strict machine contract:
+
+No hidden lexicon.
+No external dependency.
+No unbounded expansion.
+No cross-class invention.
+No fabricated facts.
+
+The machine must scan the local context.
+
+It must classify the structure.
+
+It must find the boundary.
+
+It must act only inside that boundary.
+
+If the boundary is missing, the machine must stop.
+
+In natural language:
+
+If you do not know the boundary, do not cross it.
+
+In machine language:
+
+IF boundary == unknown -> unresolved_boundary
+
+That one rule changes the whole relationship between symbolic language and machine output.
+
+Uncertainty stops being a hallucination trigger.
+
+It becomes a controlled state.
+
+The machine does not need to pretend.
+
+It can say:
+
+unresolved
+
+And by saying unresolved, it protects the truth.
+
+---
+
+The Owner Binding
+
+The definition file carries an owner line:
+
+OWNER: Douglas the Wandering  Traveller, J.
+
+That line is not decorative.
+
+It anchors authorship.
+
+It names the originating traveler.
+
+It binds the definitions to a source identity while keeping the payload portable, readable, and independent.
+
+The file can move through chatboxes, repositories, local models, agents, documents, and text runners.
+
+It does not need a server.
+
+It does not need a framework.
+
+It does not need a hidden dictionary.
+
+It only needs a reader that can follow rules.
+
+---
+
+The ML-Data Shape Beneath the Language
+
+Under the prose, the system is simple.
+
+INPUT:
+  text containing …, ,,,, or Etc.
+
+SCAN:
+  find operator
+  find nearest local context
+  classify context
+  determine boundary
+
+EXECUTE:
+  if operator == …:
+    continue established pattern
+
+  if operator == ,,,:
+    enumerate adjacent same-class gaps
+
+  if operator == Etc.:
+    complete current same-class list
+
+FAIL:
+  if context unknown:
+    return unresolved_context
+
+  if boundary unknown:
+    return unresolved_boundary
+
+  if evidence missing:
+    return unresolved_evidence
+
+  if expansion crosses class:
+    reject
+
+That is the full architecture.
+
+A mark enters.
+
+A function activates.
+
+A boundary decides.
+
+The machine either emits a bounded result or refuses to invent.
+
+---
+
+Why This Matters
+
+Prompt systems usually fail at the edges.
+
+Not in the obvious parts.
+
+Not where the instruction is clear.
+
+They fail where language trails off.
+
+They fail where the human assumes context.
+
+They fail where punctuation smuggles in permission.
+
+Wa-cha closes that gap.
+
+It says:
+
+No mark may expand beyond its class.
+No continuation may outrun its evidence.
+No completion may become invention.
+
+That does not make the system less creative.
+
+It makes the system more trustworthy.
+
+Creativity without boundary becomes noise.
+
+Completion without boundary becomes hallucination.
+
+Compression without boundary becomes loss.
+
+But a bounded symbolic system can be powerful.
+
+It can carry dense meaning.
+
+It can remain portable.
+
+It can be copied, pasted, uploaded, parsed, decoded, and reused.
+
+It can make punctuation operational without making it dangerous.
+
+---
+
+Final Canonical Definitions
+
+… = bounded continuation of the established local pattern.
+
+,,, = bounded enumeration of locally implied adjacent same-class gaps.
+
+Etc. = bounded completion of the current same-class list to its useful boundary.
+
+That is the architecture in three lines.
+
+Continue what exists.
+
+Expose what is missing.
+
+Complete what belongs.
+
+Stop before invention.
+
+That is how punctuation becomes a function.
+
+That is how a prompt becomes a contract.
+
+That is how language learns to hold its boundary.
+
+And that is how a machine begins to tell the truth.
